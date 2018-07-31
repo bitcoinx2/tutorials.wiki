@@ -18,7 +18,7 @@ In reality, you also have to include a fee for the miners of Bitcoin, to include
 
 ### There are no coins!
 
-Bitcoin does not deal with the notion of distinct "coins". There are only transactions, that have inputs ("where does the money come from?") and outputs ("where does it go to?"). Your wallet just adds them all up, the incoming and the outgoing transactions, to calculate your final balance! It does that for all the addresses that you have in your wallet.
+Bitcoin does not deal with the notion of distinct "coins". There are only transactions that have inputs ("where does the money come from?") and outputs ("where does it go to?"). Your wallet just adds them all up, the incoming and the outgoing transactions, to calculate your final balance! It does that for all the addresses that you have in your wallet.
 
 ### Your balance is not "stored" in a single address!
 
@@ -36,7 +36,7 @@ If you have carefully read the above text, then you should hopefully be able to 
 
 ### My money was sent to an unknown address!
 
-No, it was sent to a _change address_, that your wallet created for you. That address might not be displayed in your wallet, but it's still there. Your total displayed balance should include this amount that was sent back to you.
+No, it was sent to a _change address_ that your wallet created for you. That address might not be displayed in your wallet, but it's still there. Your total displayed balance should include this amount that was sent back to you.
 
 ### Is it enough to backup the private key?
 
