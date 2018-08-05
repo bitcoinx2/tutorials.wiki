@@ -30,6 +30,12 @@ If you look at the **block explorer** (a website to inspect the blockchain) and 
 
 Also this means that you should think about addresses as nothing more than a means of _receiving_ payments. It's just a way to get coins into your wallet. They will usually not stay in that address as you continue using the wallet.
 
+### There are more addresses in your wallet than you can see!
+
+Change addresses are often overlooked and are a major source of confusion for newbies. Many Qt wallets will only display the addresses that you created manually (plus a default address) in the receive window, but many more addresses are used by the wallet that are not displayed.
+
+The way how these wallets are meant to be used is to use the receive window to _receive_ payments, and let the wallet manage the storage for you (the association of funds to specific addresses). Many wallets will prefer to use new addresses when applicable to increase your privacy.
+
 # FAQ
 
 If you have carefully read the above text, then you should hopefully be able to answer this for yourself! ;)
