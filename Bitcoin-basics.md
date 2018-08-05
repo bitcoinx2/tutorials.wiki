@@ -2,7 +2,7 @@ If you are new to cryptocurrencies, or never really got a systematic introductio
 
 # How does a Bitcoin transaction work?
 
-Let's start right at the beginning. First, you have a **wallet**, which is a program that you can use to send and receive money. The first time you open the wallet it will generate many **addresses** for you internally (usually about 100), also known as **public keys**. These addresses are used to _receive_ money. You can give these addresses to anybody, since the only thing someone can do with it is to send money to it. For each public key, there exists one **private key** in your wallet that can be used to _spend_ money sent to the according public key.
+Let's start right at the beginning. First, you have a **wallet**, which is a program that you can use to send and receive money. The first time you open the wallet it will generate many **addresses** for you, also known as **public keys**. These addresses are used to _receive_ money. You can give these addresses to anybody, since the only thing someone can do with it is to send money to it. For each public key, there exists one **private key** in your wallet that can be used to _spend_ money sent to the according public key.
 
 Ok let's assume you have given your address to a friendly donator and you received 1 BTC. Now your wallet shows a balance of 1 BTC. So what happened here? It's simple: The friendly donator made a **transaction** from his wallet that contained the info to send 1 BTC to your address. So the **input** of the transaction points to the funds of the sender, and the **output** is your address. And this transaction was registered on the **blockchain**, the database of Bitcoin, so that everybody can see it.
 
