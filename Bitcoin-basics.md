@@ -36,7 +36,7 @@ If you have carefully read the above text, then you should hopefully be able to 
 
 ### My money was sent to an unknown address!
 
-No, it was sent to a _change address_ that your wallet created for you. That address might not be displayed in your wallet, but it's still there. Your total displayed balance should include this amount that was sent back to you.
+No, it was sent to a _change address_ that your wallet created for you. That address might not be displayed in your wallet, but it has always been there. Your total displayed balance should include this amount that was sent back to you.
 
 ### Is it enough to backup the private key?
 
