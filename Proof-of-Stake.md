@@ -96,7 +96,7 @@ where `Blocks per Year = one Year / Block time`. When we know the reward size, c
 
 ### Putting it together
 
-If we assume for POS 3 that everybody is staking, so that `Network weight = supply`, then we can simplify the equations as follows:
+If we assume for POS 3 that everybody is staking, so that `Network weight = Coin supply`, then we can simplify the equations as follows:
 
 ```
 POS 3 Reward = Rewards per Time * Reward size
