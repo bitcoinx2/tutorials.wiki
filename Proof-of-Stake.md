@@ -33,10 +33,7 @@ No. It will just take much longer until you get a reward, if you only have a few
 
 ### Does my PC have to be online 24/7?
 
-No. Your chance to stake is always the same. When you are offline, you will not get any rewards. Note that there is some difference between PoS v1 and PoS v2/v3!
-
-* With PoS v1, your coins will "accumulate" stake weight when you are offline. The next time you receive a stake, the reward will be pretty large. So in total, you will get the same reward as if your wallet was running 24/7.
-* On the other hand, with PoS v2 and v3, the reward does _not_ depend on the coin age, so you will always receive the same reward. In this case, the total reward will proportionally depend on the time your system was online.
+No. Your chance to stake is always the same. When you are offline, you will not get any rewards. Note that there is some difference between PoS v1 and PoS v2/v3! POS 1 and 2 have mechanisms to ensure that you will always receive the full reward according to your balance, while with POS 3 your total reward will depend on the amount of time you have been online. Fore more details, see the [Calculations section](#Calculations) below.
 
 ### Does my wallet have to be encrypted?
 
