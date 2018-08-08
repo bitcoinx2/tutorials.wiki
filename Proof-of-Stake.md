@@ -61,7 +61,7 @@ The idea of POS is that you will generate blocks according to your fair share in
 
 ### Time between rewards
 
-As I said, you will generate blocks according to your fair share in the network. This is true for POS 2 and POS 3. So you can calculate your time between rewards using this formula:
+As I said, you will generate blocks according to your fair share in the network. This is true for POS 2 and POS 3. So you can calculate the average time between your rewards using this formula:
 
 * `Waiting time = Network weight / Local weight * Block time`
 
