@@ -104,7 +104,7 @@ POS 3 Reward = Rewards per Time * Reward size
 = Time / Block time * Local weight * Percentage / Blocks per Year
 ```
 
-With `Local weight = Balance`, `Time = one Year` and `Blocks per Year = one Year / Block time` we get a reward of `Balance * Percentage` per year, which is the same as for POS 2! However, if not everybody is staking, the total reward with POS 3 will be higher than with POS 2.
+With `Local weight = Balance`, `Time = one Year` and `Blocks per Year = one Year / Block time` we get a reward of `Balance * Percentage` per year, which is the same as for POS 2! However, if not everybody is staking, the total reward with POS 3 will be higher than with POS 2 by a factor of `Coin supply / Network weight`.
 
 If we re-insert that into the above equation, we get:
 
