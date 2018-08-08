@@ -114,12 +114,10 @@ POS 3 Reward = Rewards per year * Reward size = Balance * Percentage
 => Rewards per year = Balance * Percentage / Reward size
 ```
 
-and
+and with `Rewards per year = (365 days / Waiting time)`
 
 ```
-POS 3 Reward = Rewards per Time * Reward size
-= (Time / Waiting time) * Reward size
-= (365 days / Waiting time) * Reward size = Balance * Percentage
+(365 days / Waiting time) = Balance * Percentage / Reward size
 
 => Waiting time (days) = 365 * Reward size / (Balance * Percentage)
 ```
