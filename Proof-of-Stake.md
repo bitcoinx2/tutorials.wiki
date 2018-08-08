@@ -80,11 +80,11 @@ For example with `Time = one Year` you will get the number of rewards per year.
 
 ### Total reward per time
 
-With POS 1 and 2, the reward size will be adjusted based on the last time you staked using those coins, in such a way that it totals out to a fixed percentage per year. So your total reward is calculated as a fixed percentage of your balance:
+With POS 1 and 2, the reward size will be adjusted based on the last time you staked using those coins, in such a way that it totals out to a fixed percentage per year:
 
 * `POS 1/2 Reward = Time / one Year * Balance * Percentage`
 
-so for one year that is simply `Balance * Percentage`.
+So for `Time = one Year` that is simply `Balance * Percentage`.
 
 With POS 3, the reward size is calculated as a fixed percentage of the total coin supply:
 
