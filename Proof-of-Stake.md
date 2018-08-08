@@ -90,7 +90,7 @@ With POS 3, the reward size is calculated as a fixed percentage of the total coi
 
 * `POS 3 Reward Size = Coin supply * Percentage / Blocks per Year`
 
-where `Blocks per Year = one Year / Block time`. When we know the reward size, calculating the total reward is easy:
+where `Blocks per Year = one Year / Block time`. When we know the reward size, calculating the total reward is simple:
 
 * `POS 3 Reward = Rewards per Time * Reward size`
 
