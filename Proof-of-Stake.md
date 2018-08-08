@@ -129,11 +129,11 @@ If we assume that everybody on the network is staking, the following equations h
 * You will get `Balance * Percentage` coins per year, on average
 * You will get `Balance * Percentage / 365` coins per day, on average
 
-If your coin uses PoS 3, we can additionally make the following calculations:
+If your coin uses POS 3, we can additionally make the following calculations:
 
 * You will get a reward `Balance * Percentage / Reward size` times per year, on average.
 * You will get a reward `Balance * Percentage / Reward size / 365` times per day, on average.
 * The average waiting time is `365 * Reward size / (Balance * Percentage)` days (the inverse of the above).
 * The minimum balance you need to stake at least 365 times per year (once a day on average) is `365 * Reward size / Percentage` (setting the above to 1).
 
-Realistically, all of these numbers will be better by a factor of `Coin supply / Network weight` because not everybody is staking. As a rule of thumb assume that 50% will be staking, so the numbers will be better (higher or lower) by a factor of 2.
+Realistically, all of these numbers will be better by a factor of `Coin supply / Network weight` for POS 3, because not everybody is staking. As a rule of thumb assume that 50% will be staking, so the numbers will be better (higher or lower) by a factor of 2.
