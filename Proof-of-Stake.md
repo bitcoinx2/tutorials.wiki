@@ -128,7 +128,7 @@ POS 3 Reward = Rewards per Time * Reward size
 
 ## Example calculations
 
-If assuming that everybody on the network is staking, the following equations hold for all classical POS implementations:
+If we assume that everybody on the network is staking, the following equations hold for all classical POS implementations:
 
 * You will get `Balance * Percentage` coins per year, on average
 * You will get `Balance * Percentage / 365` coins per day, on average
