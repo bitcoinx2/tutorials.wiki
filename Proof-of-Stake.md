@@ -93,7 +93,7 @@ where `Blocks per Year = one Year / Block time`. When we know the reward size, c
 
 ### Putting it together
 
-If we assume for POS 3 that everybody is staking, so that `Network weight = Coin supply`, then we can simplify the equations as follows:
+If we assume for POS 3 that _everybody_ is staking, so that `Network weight = Coin supply`, we can simplify the equations as follows:
 
 ```
 POS 3 Reward = Rewards per Time * Reward size
@@ -104,9 +104,9 @@ POS 3 Reward = Rewards per Time * Reward size
 = Time / Block time * Local weight * Percentage / Blocks per Year
 ```
 
-With `Local weight = Balance`, `Time = one Year` and `Blocks per Year = one Year / Block time` we get a reward of `Balance * Percentage` per year, which is the same as for POS 2! However, if not everybody is staking, the total reward with POS 3 will be higher than with POS 2 by a factor of `Coin supply / Network weight`.
+With `Local weight = Balance`, `Time = one Year` and `Blocks per Year = one Year / Block time` we get a total reward of `Balance * Percentage` per year, which is the same as for POS 2!
 
-If we re-insert that into the above equation, we get:
+If we re-insert this lower bound of the total reward into the original equation, we get:
 
 ```
 POS 3 Reward = Rewards per year * Reward size = Balance * Percentage
@@ -122,6 +122,8 @@ and with `Rewards per year = (365 days / Waiting time)`
 => Waiting time (days) = 365 * Reward size / (Balance * Percentage)
 ```
 
+Realistically not everybody is staking, so the numbers will be better by a factor of `Coin supply / Network weight`. In particular, the total reward with POS 3 will be higher than with POS 2 if you stake 24/7.
+
 ## Example calculations
 
 If we assume that everybody on the network is staking, the following equations hold for all classical POS implementations:
@@ -136,4 +138,4 @@ If your coin uses POS 3, we can additionally make the following calculations:
 * The average waiting time is `365 * Reward size / (Balance * Percentage)` days (the inverse of the above).
 * The minimum balance you need to stake at least 365 times per year (once a day on average) is `365 * Reward size / Percentage` (setting the above to 1).
 
-Realistically, all of these numbers will be better by a factor of `Coin supply / Network weight` for POS 3, because not everybody is staking. As a rule of thumb assume that 50% will be staking, so the numbers will be better (higher or lower) by a factor of 2 if you stake 24/7, and will be about accurate if you stake 12 hours a day.
+As a rule of thumb we can assume that 50% will be staking, so the numbers will be better (higher or lower) by a factor of 2 if you stake 24/7, and will be about accurate if you stake 12 hours a day.
