@@ -139,3 +139,7 @@ If your coin uses POS 3, we can additionally make the following calculations:
 * The minimum balance you need to stake at least 365 times per year (once a day on average) is `365 * Reward size / Percentage` (setting the above to 1).
 
 As a rule of thumb we can assume that 50% will be staking, so for POS 3 the numbers will be better (higher or lower) by a factor of 2 if you stake 24/7, and will be about accurate if you stake 12 hours a day.
+
+# Optimization
+
+tbd.
