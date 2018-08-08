@@ -138,4 +138,4 @@ If your coin uses PoS 3, we can additionally make the following calculations:
 * You will get a reward `Balance * Percentage / Reward size` times per year, on average.
 * You will get a reward `Balance * Percentage / Reward size / 365` times per day, on average.
 * The average waiting time is `365 * Reward size / (Balance * Percentage)` days (the inverse of the above).
-* The minimum balance you need to stake at least 365 times per year (once a day on average) is `365 * Reward size / Percentage` (setting the above to 1)
+* The minimum balance you need to stake at least 365 times per year (once a day on average) is `365 * Reward size / Percentage` (setting the above to 1).
