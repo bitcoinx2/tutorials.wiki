@@ -33,7 +33,7 @@ No. It will just take much longer until you get a reward, if you only have a few
 
 ### Does my PC have to be online 24/7?
 
-No. But you might not get the full reward if you are offline a lot, depending on the implementation. POS 1 and 2 have mechanisms to ensure that you will always receive the full reward according to your balance, while with POS 3 your total reward will depend on the amount of time you have been online. Fore more details, see the [Calculations section](#Calculations) below.
+No. But you might not get the full reward if you are offline a lot, depending on the implementation. POS 1 and 2 have mechanisms to ensure that you will always receive the full reward according to your balance, while with POS 3, your total reward will depend on the amount of time you have been online. Fore more details, see the [Calculations section](#Calculations) below.
 
 ### Does my wallet have to be encrypted?
 
