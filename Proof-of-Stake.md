@@ -76,6 +76,8 @@ Based on the above formula, you can calculate the number of rewards per time uni
 
 * `Rewards per Time = Time / Waiting time`
 
+For example with `Time = one Year` you will get the number of rewards per year.
+
 ### Total reward per time
 
 With POS 1 and 2, the reward size will be adjusted based on the last time you staked using those coins, in such a way that it totals out to a fixed percentage per year. So your total reward is calculated as a fixed percentage of your balance:
