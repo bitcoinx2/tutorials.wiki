@@ -54,22 +54,86 @@ When some of your coins have staked or just arrived at your wallet, they are "di
 
 See above.
 
-### How much reward do I get?
-
-That depends on your project. The number is usually given as the percentage of your balance that you will get per year (if you stake 24/7, that is). You can make some rough calculations like this: Let's say your coin's staking interest is `P` percent per year (`P` is a variable, e.g. 0.1 = 10%) and you have `N` coins in your wallet. Then we can do the following calculations (all of this is only an _average_!)
-
-* You will get `N * P` coins per year.
-* You will get `N * P / 365` coins per day.
-
-If your coin uses PoS v3, and the reward size is fixed to `S` coins, we can additionally make the following calculations:
-
-* You will get a reward `N * P / S` times per year.
-* You will get a reward `N * P / 365 / S` times per day.
-* The average waiting time is `1 / (N * P / 365 / S)` days.
-* The number of coins you need to stake at least 365 times per year is `N = 1 / (P / 365 / S)`.
-
-These calculations are not 100% accurate, because the curve is exponential, the new coins you earned will add to your local weight after they have become mature! But using a linear estimation here is usually good enough to get an idea.
-
 ### Why is my stake "conflicted" or "not accepted"?
 
 You created (minted/forged) a block, and should get the reward, but some other block was added to the blockchain some seconds earlier than yours. That means your block is not included in the current blockchain. This is completely normal, the next time you may be some seconds earlier than someone else.
+
+# Calculations
+
+The idea of POS is that you will generate blocks according to your fair share in the network. For example, if you own 1% of the coins in the network, you will generate every 100th block. Unfortunately the "local weight" and the "network weight" are not completely accurate numbers, as coins that just generated a block are disqualified for a certain time and do not contribute to the weight until the stake is mature. We will still use these two numbers for a rough estimation. Also, because new coins you earned will add to your local weight after they have become mature, the reward curve is exponential. But using a linear estimation here is usually good enough to get an idea.
+
+### Time between rewards
+
+As I said, you will generate blocks according to your fair share in the network. This is true for POS 2 and POS 3. So you can calculate your time between rewards using this formula:
+
+* `Waiting time = Network weight / Local weight * Block time`
+
+In POS 1, your local weight will increase over time, so even very small balances will get a reward from time to time. This comes with various security problems, which is why POS 2 was invented.
+
+### Number of rewards per time
+
+Based on the above formula, you can calculate the number of rewards per time unit by dividing your desired time span through your expected waiting time:
+
+* `Rewards per Time = Time / Waiting time`
+
+### Total reward per time
+
+With POS 1 and 2, the reward size will be adjusted based on the last time you staked using those coins, in such a way that it totals out to a fixed percentage per year. So your total reward is calculated as a fixed percentage of your balance:
+
+* `POS 1/2 Reward = Time / one Year * Balance * Percentage`
+
+so for one year that is simply `Balance * Percentage`.
+
+With POS 3, the reward size is calculated as a fixed percentage of the total coin supply:
+
+* `POS 3 Reward Size = Coin supply * Percentage / Blocks per Year`
+
+where `Blocks per Year = one Year / Block time`. When we know the reward size, calculating the total reward is easy:
+
+* `POS 3 Reward = Rewards per Time * Reward size`
+
+### Putting it together
+
+If we assume for POS 3 that everybody is staking, so that `Network weight = supply`, then we can simplify the equations as follows:
+
+```
+POS 3 Reward = Rewards per Time * Reward size
+= Rewards per Time * (Coin supply * Percentage / Blocks per Year)
+= (Time / Waiting time) * (Coin supply * Percentage / Blocks per Year)
+= (Time / (Network weight / Local weight * Block time)) * (Coin supply * Percentage / Blocks per Year)
+= Time / Block time * Local weight * Percentage / Blocks per Year
+```
+
+With `Local weight = Balance` and `Time = one Year` we get a reward of `Balance * Percentage` per year, which is the same as for POS 2! However, if not everybody is staking, the total reward with POS 3 will be higher than with POS 2.
+
+If we re-insert that into the above equation, we get:
+
+```
+POS 3 Reward = Rewards per year * Reward size = Balance * Percentage
+
+=> Rewards per year = Balance * Percentage / Reward size
+```
+
+and
+
+```
+POS 3 Reward = Rewards per Time * Reward size
+= (Time / Waiting time) * Reward size
+= (365 days / Waiting time) * Reward size = Balance * Percentage
+
+=> Waiting time (days) = 365 / (Balance * Percentage) * Reward size
+```
+
+## Example calculations
+
+If assuming that everybody on the network is staking, the following equations hold for all classical POS implementations:
+
+* You will get `Balance * Percentage` coins per year, on average
+* You will get `Balance * Percentage / 365` coins per day, on average
+
+If your coin uses PoS 3, we can additionally make the following calculations:
+
+* You will get a reward `Balance * Percentage / Reward size` times per year, on average.
+* You will get a reward `Balance * Percentage / Reward size / 365` times per day, on average.
+* The average waiting time is `365 / (Balance * Percentage) * Reward size` days.
+* The minimum balance you need to stake at least 365 times per year is `Reward size * 365 / Percentage`.
