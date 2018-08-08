@@ -102,7 +102,8 @@ If we assume for POS 3 that everybody is staking, so that `Network weight = Coin
 POS 3 Reward = Rewards per Time * Reward size
 = Rewards per Time * (Coin supply * Percentage / Blocks per Year)
 = (Time / Waiting time) * (Coin supply * Percentage / Blocks per Year)
-= (Time / (Network weight / Local weight * Block time)) * (Coin supply * Percentage / Blocks per Year)
+= (Time / (Network weight / Local weight * Block time))
+    * (Coin supply * Percentage / Blocks per Year)
 = Time / Block time * Local weight * Percentage / Blocks per Year
 ```
 
