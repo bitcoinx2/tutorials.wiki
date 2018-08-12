@@ -1,4 +1,4 @@
-Many people wonder what Proof of Stake is, and how it works. Instead of asking questions and having them answered individually, please try to inform yourself using the resources shown here, first. You are (by far!) not the only one having these questions, so please educate yourself first instead of asking the same set of questions _again_! ;)
+Many people wonder what Proof of Stake is, and how it works. In this document you will find a few overview links, and a FAQ further down. If there is anything missing or still unclear, feel free to ask me about it!
 
 **Overview:** 
 
