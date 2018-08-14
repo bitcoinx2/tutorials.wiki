@@ -65,7 +65,7 @@ As I said, you will generate blocks according to your fair share in the network.
 
 * `Waiting time = Network weight / Local weight * Block time`
 
-In POS 1, your local weight will increase over time, so even very small balances will get a reward from time to time. This comes with various security problems, which is why POS 2 was invented.
+where `Network weight` is the total balance of _all_ participants in the network, including ourselves. In POS 1, your local weight will increase over time, so even very small balances will get a reward from time to time. This comes with various security problems, which is why POS 2 was invented.
 
 ### Number of rewards per time
 
